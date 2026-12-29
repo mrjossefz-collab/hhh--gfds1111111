@@ -1,0 +1,190 @@
+<!doctype html>
+<html lang="fr"><head><meta charset="utf-8">
+<title>Révision Biologie cellulaire PCEM1</title>
+<meta name="claude:search" content="Application de révision de biologie cellulaire PCEM1 : résumés courts par chapitre (noyau, réplication, mitose, méiose, cycle cellulaire, transcription, traduction, signalisation) et quiz type QCM avec corrections. Flashcards-like study quiz in French.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<style>
+:root{--bg:#f5f3f8;--card:#fff;--ink:#251b3a;--mute:#6b6180;--violet:#4b2e83;--eosin:#c2386b;--line:#ddd6e8;--ok:#1d7a52;--ko:#b3263c;--on:#fff;box-sizing:border-box;padding-top:env(safe-area-inset-top,0);padding-bottom:env(safe-area-inset-bottom,0)}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]){color-scheme:dark;--bg:#171223;--card:#221b33;--ink:#eee9f7;--mute:#aba1c0;--violet:#b9a0f0;--eosin:#f07aa5;--line:#3a3050;--ok:#62d3a0;--ko:#ff8496;--on:#171223}}
+:root[data-theme=dark]{color-scheme:dark;--bg:#171223;--card:#221b33;--ink:#eee9f7;--mute:#aba1c0;--violet:#b9a0f0;--eosin:#f07aa5;--line:#3a3050;--ok:#62d3a0;--ko:#ff8496;--on:#171223}
+html{scroll-padding-top:env(safe-area-inset-top,0)}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 system-ui,sans-serif}
+main{max-width:44rem;margin:auto;padding:1.2rem}
+h1,h2{font-family:Georgia,serif;line-height:1.2;color:var(--violet)}
+button{font:inherit;color:inherit;background:var(--card);border:1px solid var(--line);border-radius:8px;padding:.6rem .9rem;cursor:pointer}
+button:focus-visible,label:focus-within{outline:3px solid var(--eosin);outline-offset:2px}
+.p{background:var(--violet);color:var(--on);border-color:var(--violet)}
+.row{display:flex;gap:.5rem;flex-wrap:wrap;margin:1rem 0}
+.ch{display:flex;justify-content:space-between;gap:1rem;width:100%;text-align:left;border-width:0 0 1px;border-radius:0;background:none;padding:.9rem .2rem}
+.ch span:last-child{color:var(--mute);white-space:nowrap}
+li{margin:.45rem 0}li::marker{color:var(--eosin)}
+label{display:flex;gap:.7rem;background:var(--card);border:2px solid var(--line);border-radius:8px;padding:.7rem;margin:.5rem 0}
+label.ok{border-color:var(--ok)}label.ko{border-color:var(--ko)}
+.mute{color:var(--mute)}
+
+header{display:flex;justify-content:space-between;align-items:center;margin-bottom:.5rem}
+main{padding-bottom:6rem}
+nav{position:fixed;left:0;right:0;bottom:0;display:flex;background:var(--card);border-top:1px solid var(--line);padding-bottom:env(safe-area-inset-bottom,0)}
+nav button{flex:1;border:0;border-radius:0;background:none;font-size:.82rem;padding:.8rem .2rem;color:var(--mute)}
+nav button[aria-current=page]{color:var(--eosin);box-shadow:inset 0 3px var(--eosin);font-weight:700}
+.hero{background:var(--violet);color:var(--on);border-radius:18px 18px 60px 18px;padding:1.4rem}
+.hero b{font:2.6rem Georgia,serif}
+.bar{height:8px;background:var(--line);border-radius:9px;overflow:hidden}.bar i{display:block;height:100%;background:var(--eosin)}
+.flow{display:flex;flex-wrap:wrap;gap:.4rem;align-items:center;margin:1rem 0}.flow span{border:2px solid var(--violet);border-radius:99px;padding:.2rem .8rem;font-size:.9rem}.flow em{color:var(--eosin);font-style:normal}
+.flash{width:100%;min-height:15rem;font:1.3rem Georgia,serif;border:2px solid var(--violet);border-radius:18px;padding:1.5rem}
+input[type=search]{width:100%;font:inherit;padding:.7rem;border-radius:8px;border:1px solid var(--line);background:var(--card);color:var(--ink)}
+nav[hidden]{display:none}#who:empty{display:none}input.f{display:block;width:100%;font:inherit;padding:.7rem;margin:.2rem 0 1rem;border-radius:8px;border:1px solid var(--line);background:var(--card);color:var(--ink)}p>label{display:block;border:0;background:none;padding:0;margin:0}
+
+body{background-image:radial-gradient(circle at 12% 18%,color-mix(in srgb,var(--eosin) 13%,transparent) 0 70px,transparent 72px),radial-gradient(circle at 92% 55%,color-mix(in srgb,var(--violet) 12%,transparent) 0 120px,transparent 122px),radial-gradient(circle,color-mix(in srgb,var(--violet) 14%,transparent) 1.5px,transparent 2px);background-size:100% 100%,100% 100%,26px 26px;background-attachment:fixed}
+header strong{font:700 1.25rem Georgia,serif;color:var(--violet)}
+.hero{display:flex;align-items:center;gap:1rem;justify-content:space-between;border-radius:42% 30% 38% 28%/30% 40% 30% 42%;padding:1.8rem;background:linear-gradient(135deg,var(--violet),var(--eosin))}
+.cell{width:110px;flex:none}
+#app .ch{background:var(--card);border:1px solid var(--line);border-radius:999px 18px 18px 999px;margin:.55rem 0;padding:.6rem 1rem .6rem .6rem;align-items:center}
+.ic{flex:none;width:3rem;height:3rem;border-radius:50%;display:grid;place-items:center;font-size:1.4rem;background:color-mix(in srgb,var(--eosin) 16%,var(--card));border:3px double var(--violet)}
+.ch .t{flex:1}
+nav button span{display:block;font-size:1.25rem}
+label.opt,#app input+span{overflow-wrap:anywhere}
+.flash{border-radius:46% 40% 44% 38%/22% 28% 24% 30%;border:4px double var(--violet);padding:2rem}
+:root{--bg:#f2f7f8;--card:#fff;--ink:#102a38;--mute:#526b77;--violet:#08606e;--eosin:#c8323f;--line:#d3e4e7;--on:#fff}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#0b1a22;--card:#122630;--ink:#e6f3f5;--mute:#93adb5;--violet:#5fd0d6;--eosin:#ff7d86;--line:#24424e;--on:#06151b}}
+:root[data-theme=dark]{color-scheme:dark;--bg:#0b1a22;--card:#122630;--ink:#e6f3f5;--mute:#93adb5;--violet:#5fd0d6;--eosin:#ff7d86;--line:#24424e;--on:#06151b}
+:root[data-big]{font-size:19px}:root[data-big] body{font-size:1rem}
+body{background-image:linear-gradient(var(--line) 1px,transparent 1px),linear-gradient(90deg,var(--line) 1px,transparent 1px);background-size:100% 100%;background-size:32px 32px}
+h1,h2,header strong,.hero b{font-family:system-ui,sans-serif}
+header{background:var(--card);border:1px solid var(--line);border-left:6px solid var(--eosin);border-radius:12px;padding:.6rem 1rem}
+.hero{background:var(--violet);border-radius:16px;padding:1.4rem}
+#app .ch,.flash,button,label{border-radius:12px}
+.ic{border-radius:12px;border:1px solid var(--line)}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:.7rem}.grid button{padding:1.2rem .7rem;text-align:left;border-top:4px solid var(--violet)}
+</style></head><body><main><header><strong>⚕️ CytoRévision</strong><span id="timer" role="timer"></span><button id="who" aria-label="Se déconnecter"></button></header><div id="app"></div></main><nav id="nav"></nav>
+<script>
+// [titre, résumé, questions: [énoncé, [bonnes], [fausses], explication]]
+const C=[
+["Noyau et nucléole",
+["Le noyau stocke l’ADN : réplication, transcription, maturation des ARN, assemblage des ribosomes.","Nucléosome : ADN enroulé autour d’un octamère (H2A, H2B, H3, H4 en double) ; H1 resserre la structure.","Nucléole : centres fibrillaires, composant fibrillaire dense, composant granulaire.","Organisateurs nucléolaires : bras courts des chromosomes 13, 14, 15, 21, 22.","Pré-ARNr 45S → 18S, 5,8S, 28S. L’ARN 5S est transcrit hors du nucléole par l’ARN pol III.","Petite sous-unité 40S (18S) ; grande 60S (5S, 5,8S, 28S)."],
+[["Quels chromosomes portent les organisateurs nucléolaires ?",["13, 14, 15, 21 et 22"],["1, 2, 3, 4 et 5","18, 19, 20, X et Y"],"Ce sont les chromosomes acrocentriques."],
+["La sous-unité 60S contient quels ARNr ?",["5S","5,8S","28S"],["18S"],"L’ARNr 18S est dans la petite sous-unité 40S."],
+["Quelle histone n’appartient pas à l’octamère ?",["H1"],["H2A","H3","H4"],"H1 resserre le nucléosome."],
+["Qui transcrit l’ARNr 5S ?",["L’ARN polymérase III"],["L’ARN polymérase II","La primase"],"Il est transcrit dans le nucléoplasme."]]],
+["Réplication de l’ADN",
+["En phase S ; semi-conservative, bidirectionnelle, semi-discontinue, à partir de plusieurs origines riches en A-T.","Hélicase : sépare les brins. SSB : stabilise. Topoisomérase : élimine les supertours.","La primase pose une amorce d’ARN ; l’ADN polymérase allonge en 5’→3’.","Brin retardé : fragments d’Okazaki, reliés par la ligase.","Correction d’erreurs : activité exonucléase 3’→5’.","Télomères (TTAGGG) allongés par la télomérase, une transcriptase inverse."],
+[["Dans quel sens l’ADN polymérase synthétise-t-elle ?",["5’ → 3’"],["3’ → 5’","Dans les deux sens sur un même brin"],"La matrice est lue en 3’→5’."],
+["Quelle enzyme élimine les supertours ?",["La topoisomérase"],["L’hélicase","La ligase","La primase"],"Elle agit en avant de la fourche."],
+["La réplication est :",["Semi-conservative","Bidirectionnelle","Semi-discontinue"],["Conservative"],"Chaque molécule fille garde un brin parental."],
+["Quelles cellules ont une télomérase active ?",["Cellules souches","Cellules germinales","Cellules cancéreuses"],["Globules rouges matures"],"Réponse du TD 4 ; les globules rouges matures n’ont pas de noyau."]]],
+["Mitose",
+["Une cellule à 2n donne deux cellules identiques à 2n.","Prophase : condensation, fuseau, rupture de l’enveloppe nucléaire à la fin.","Métaphase : plaque équatoriale, condensation maximale.","Anaphase : séparation des chromatides sœurs. A : microtubules kinétochoriens raccourcissent ; B : les pôles s’éloignent.","Télophase : décondensation, enveloppe et nucléole réapparaissent, puis cytodiérèse."],
+[["Que se sépare-t-il à l’anaphase de la mitose ?",["Les chromatides sœurs"],["Les chromosomes homologues","Les nucléoles"],"Le centromère se clive."],
+["À quelle phase la condensation est-elle maximale ?",["Métaphase"],["Prophase","Télophase"],"Les chromosomes forment la plaque métaphasique."],
+["Combien de kinétochores par centromère de chromosome dupliqué ?",["Deux"],["Un","Quatre"],"Un par chromatide."]]],
+["Méiose",
+["Une réplication puis deux divisions : quatre cellules haploïdes, génétiquement différentes.","Prophase I : leptotène, zygotène (appariement), pachytène (crossing-over), diplotène, diacinèse.","Anaphase I : séparation des homologues (division réductionnelle).","Intercinèse : pas de réplication.","Méiose II : séparation des chromatides sœurs (division équationnelle)."],
+[["Que se passe-t-il à l’anaphase I ?",["Séparation des chromosomes homologues"],["Séparation des chromatides sœurs","Réplication de l’ADN"],"Les chromatides restent attachées."],
+["Pendant quel stade a lieu le crossing-over ?",["Pachytène"],["Leptotène","Diacinèse"],"Entre chromosomes homologues appariés."],
+["À propos de la méiose II :",["C’est une division équationnelle","Les chromatides sœurs se séparent"],["Elle est précédée d’une réplication","Elle réduit encore le nombre de chromosomes"],"Elle ressemble à une mitose."]]],
+["Régulation du cycle cellulaire",
+["MPF = Cdk1 (p34, catalytique) + cycline B (régulatrice) ; déclenche l’entrée en mitose.","Phosphorylations sur Thr14 et Tyr15 inhibitrices ; la phosphatase Cdc25 les retire. Thr161 phosphorylée : active.","Les Cdk sont des sérine-thréonine kinases ; chaque cycline apparaît à un moment précis.","G0→G1 : CDK4/6-cycline D. G1/S : CDK2-cycline E.","pRb phosphorylée libère E2F, qui active les gènes de la réplication."],
+[["Le MPF est formé de :",["Cdk1 et cycline B"],["CDK4 et cycline D","CDK2 et cycline E"],"Cdk1 est aussi appelée p34 cdc2."],
+["Quel est le rôle de Cdc25 ?",["Déphosphoryler Cdk1 et l’activer"],["Phosphoryler Thr14 et Tyr15","Dégrader la cycline B"],"C’est une phosphatase."],
+["La pRb non phosphorylée :",["Inhibe les facteurs E2F"],["Active la réplication","Est une cycline"],"Sa phosphorylation libère E2F."]]],
+["Transcription et maturation",
+["ADN → ARN en 5’→3’ ; le brin matrice est lu en 3’→5’.","TBP reconnaît la boîte TATA ; TBP + TAF = TFIID. TFIIH (kinase) phosphoryle le domaine C-terminal de l’ARN pol II.","Coiffe 7-méthylguanosine en 5’.","Épissage par le splicéosome : introns éliminés, exons reliés.","Queue poly(A) en 3’ (signal AAUAAA), sans matrice.","Épissage alternatif : plusieurs protéines à partir d’un gène."],
+[["Quelle protéine reconnaît la boîte TATA ?",["TBP"],["PABP","eRF1","SSB"],"TBP fait partie de TFIID."],
+["Les maturations du pré-ARNm sont :",["Coiffe en 5’","Épissage","Polyadénylation en 3’"],["Fixation d’un acide aminé"],"Elles ont lieu dans le noyau."],
+["Brin codant 5’-ATGCCA-3’ : quel est l’ARN ?",["5’-AUGCCA-3’"],["5’-UACGGU-3’","5’-UGGCAU-3’"],"Même séquence que le brin codant, U à la place de T."]]],
+["Traduction",
+["Code à triplets : 64 codons, redondant, non ambigu, non chevauchant. AUG initie ; UAA, UAG, UGA arrêtent.","Aminoacyl-ARNt synthétase : charge l’acide aminé à l’extrémité 3’ de l’ARNt.","Sites du ribosome : A (arrivée), P (peptide), E (sortie).","Procaryotes : Shine-Dalgarno et fMet. Eucaryotes : coiffe (eIF4E), balayage, Met.","Élongation : arrivée, liaison peptidique, translocation (2 GTP par liaison).","Terminaison : RF1, RF2, RF3 (procaryotes) ; eRF1, eRF3 (eucaryotes).","Drépanocytose : Glu remplacé par Val dans la β-globine."],
+[["Quels sont des codons stop ?",["UAA","UAG","UGA"],["AUG"],"AUG est le codon initiateur."],
+["Où arrive un nouvel aminoacyl-ARNt ?",["Site A"],["Site P","Site E"],"Sauf l’ARNt initiateur, placé au site P."],
+["L’anticodon qui s’apparie au codon 5’-CCU-3’ est :",["3’-GGA-5’"],["5’-GGA-3’","3’-CCU-5’"],"Appariement antiparallèle."],
+["Quelle mutation cause la drépanocytose ?",["Glu → Val"],["Val → Glu","Un codon stop précoce"],"Gène HBB, chromosome 11."]]],
+["Membranes, cytosquelette et signalisation",
+["Système endomembranaire : cavités et vésicules, flux membranaires ; les protéines SNARE assurent l’adressage.","Lysosome : membrane simple, pH acide, digestion intracellulaire.","Golgi : organite polarisé ; maturation des protéines et formation des lysosomes.","Microtubules (tubuline), actine (G → F, ATP), filaments intermédiaires (architecture).","Récepteur tyrosine kinase : l’autophosphorylation déclenche la cascade.","Voie AMPc : AMPc → PKA, qui phosphoryle ses cibles. Voie PLC : IP3 libère le Ca2+."],
+[["À propos des lysosomes :",["Membrane simple","Digestion intracellulaire","pH acide"],["Riches en oxydases"],"Les oxydases sont dans les peroxysomes."],
+["Si l’autophosphorylation du récepteur est bloquée :",["La réponse cellulaire diminue"],["La prolifération augmente","Rien ne change"],"La cascade en aval n’est plus activée."],
+["Comment la PKA modifie-t-elle ses cibles ?",["Par phosphorylation"],["Par glycosylation","Par protéolyse"],"C’est une kinase."],
+["La colchicine :",["Bloque la formation des microtubules"],["Bloque l’actine","Détruit les lysosomes"],"Utilisée contre la goutte."]]]
+];
+const app=document.getElementById('app'),tm=document.getElementById('timer'),nav=document.getElementById('nav');
+let D,tick,user;
+const get=k=>{try{return JSON.parse(localStorage.getItem(k))}catch(e){return null}};
+const put=(k,v)=>{try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}};
+let U=get('bc-users')||{};
+const save=()=>put('bc:'+user,D);
+const mix=a=>a.map(x=>[Math.random(),x]).sort((a,b)=>a[0]-b[0]).map(x=>x[1]);
+const all=C.flatMap(c=>c[2]);
+const F=['ADN>Pré-ARNr 45S>18S, 5,8S, 28S>Sous-unités 40S et 60S','Hélicase>Primase>ADN polymérase>Ligase','Prophase>Métaphase>Anaphase>Télophase','Leptotène>Zygotène>Pachytène>Diplotène>Diacinèse','G0>G1 (CDK4/6 + D)>G1/S (CDK2 + E)>Mitose (CDK1 + B)','ADN>Pré-ARNm>Coiffe, épissage, poly(A)>ARNm','Initiation>Élongation>Terminaison','Ligand>Récepteur>Kinases>Réponse'];
+const h=s=>{app.innerHTML=s;scrollTo(0,0)};
+const on=(q,f)=>app.querySelectorAll(q).forEach(b=>b.onclick=()=>f(b));
+const stop=()=>{clearInterval(tick);tm.textContent=''};
+const tabs={Accueil:home,Cours:courses,Quiz:quizMenu,Cartes:cards,Plus:more};
+function tab(t){stop();[...nav.children].forEach(b=>b.setAttribute('aria-current',b.dataset.t==t?'page':'false'));tabs[t]()}
+Object.keys(tabs).forEach(t=>{const b=document.createElement('button');b.innerHTML='<span aria-hidden="true">'+{Accueil:'🔬',Cours:'📖',Quiz:'🧪',Cartes:'🧫',Plus:'➕'}[t]+'</span>'+t;b.dataset.t=t;b.onclick=()=>tab(t);nav.append(b)});
+const IC=['🟣','🧬','➗','🥚','🔄','📜','⚙️','📡'];
+const CELL='<svg class="cell" viewBox="0 0 120 80" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="4" stroke-linejoin="round"><path d="M0 46h28l8-12 10 34 14-60 12 48 8-10h40"/></svg>';//<svg class="cell" viewBox="0 0 120 120" aria-hidden="true" fill="none" stroke="#fff" stroke-width="3"><path d="M60 6c30 0 54 20 54 52s-22 56-56 56S6 92 6 62 30 6 60 6Z" fill="#ffffff22"/><circle cx="55" cy="58" r="24" fill="#ffffff44"/><circle cx="61" cy="52" r="7" fill="#fff"/><ellipse cx="90" cy="78" rx="13" ry="7" transform="rotate(-35 90 78)"/><path d="M84 80l4-5 3 3 5-5M24 82q14 16 32 14M28 92q10 10 24 9M82 30h.1M94 46h.1M30 30h.1" stroke-linecap="round"/></svg>';
+const list=(fn)=>C.map((c,i)=>{const p=D.s[i]||0;return `<button class="ch" data-i="${i}"><span class="ic" aria-hidden="true">${IC[i]}</span><span class="t">${c[0]}<div class="bar"><i style="width:${p}%"></i></div></span><span>${p} %</span></button>`}).join('');
+function home(){
+const avg=Math.round(C.reduce((a,c,i)=>a+(D.s[i]||0),0)/C.length),weak=C.map((c,i)=>i).sort((a,b)=>(D.s[a]||0)-(D.s[b]||0))[0];
+h(`<div class="hero"><div><b>${avg} %</b><p>de maîtrise. ${D.n} réponses données, ${D.ok} justes.</p></div>${CELL}</div><h2>À travailler maintenant</h2><p>${C[weak][0]}</p><div class="row"><button class="p" id="l">Lire le résumé</button><button id="x">Examen chronométré</button></div><h2>Vos chapitres</h2>${list()}`);
+on('#l',()=>summary(weak));on('#x',exam);on('.ch',b=>summary(+b.dataset.i))}
+function courses(){
+h('<h2>Résumés</h2><input type="search" id="s" placeholder="Chercher un mot : TATA, ligase, MPF…" aria-label="Chercher dans les résumés"><div id="r"></div>');
+const s=document.getElementById('s'),r=document.getElementById('r');
+s.oninput=()=>{const q=s.value.trim().toLowerCase();
+r.innerHTML=q?(C.flatMap((c,i)=>c[1].filter(x=>x.toLowerCase().includes(q)).map(x=>`<button class="ch" data-i="${i}"><span>${x}<br><small class="mute">${c[0]}</small></span></button>`)).join('')||'<p>Aucun résultat. Essayez un autre mot.</p>'):list();
+r.querySelectorAll('.ch').forEach(b=>b.onclick=()=>summary(+b.dataset.i))};s.oninput()}
+function summary(i){stop();
+h(`<h2>${C[i][0]}</h2><div class="flow">${F[i].split('>').map(x=>'<span>'+x+'</span>').join('<em>›</em>')}</div><ul>${C[i][1].map(x=>'<li>'+x+'</li>').join('')}</ul><div class="row"><button class="p" id="q">Me poser les questions</button><button id="c">Cartes du chapitre</button></div>`);
+on('#q',()=>quiz(mix(C[i][2]),i));on('#c',()=>cards(i))}
+function quizMenu(){h(`<h2>Choisir un quiz</h2><div class="row"><button class="p" id="x">Examen chronométré : ${D.len||15} questions</button></div>`+list());on('#x',exam);on('.ch',b=>quiz(mix(C[+b.dataset.i][2]),+b.dataset.i))}
+function exam(){stop();const N=D.len||15,end=Date.now()+N*48000,st={q:mix(all).slice(0,N),score:0,n:0};
+const up=()=>{const t=Math.max(0,Math.round((end-Date.now())/1000));tm.textContent=Math.floor(t/60)+':'+String(t%60).padStart(2,'0');if(!t)result(st)};
+quiz(st.q,null,st);tick=setInterval(up,1000);up()}
+function result(st){stop();h(`<h2>Score : ${st.score} / ${st.q.length}</h2><p>Soit ${(st.score/st.q.length*20).toFixed(1)} / 20.</p><div class="row"><button class="p" id="e">Voir mes erreurs</button><button id="b">Accueil</button></div>`);on('#e',()=>errors());on('#b',()=>tab('Accueil'))}
+function quiz(Q,ch,st={q:Q,score:0,n:0}){
+if(st.n==Q.length){if(ch!=null){D.s[ch]=Math.max(D.s[ch]||0,Math.round(st.score/Q.length*100));save()}return result(st)}
+const q=Q[st.n],[t,good,wrong,why]=q,multi=good.length>1,o=mix([...good,...wrong]);
+h(`<p class="mute">Question ${st.n+1} sur ${Q.length}. ${multi?'Plusieurs réponses.':'Une seule réponse.'}</p><h2>${t}</h2>${o.map(x=>`<label><input type="${multi?'checkbox':'radio'}" name="o"><span>${x}</span></label>`).join('')}<p id="why" aria-live="polite"></p><div class="row"><button class="p" id="v">Valider</button></div>`);
+const v=document.getElementById('v');let done=false;
+v.onclick=()=>{if(done){st.n++;return quiz(Q,ch,st)}
+const I=[...app.querySelectorAll('input')];if(!I.some(x=>x.checked))return;done=true;let win=true;
+I.forEach((x,k)=>{const g=good.includes(o[k]),l=x.parentNode;if(g!=x.checked)win=false;if(g){l.classList.add('ok');l.append(' ✓')}else if(x.checked){l.classList.add('ko');l.append(' ✗')}x.disabled=true});
+D.n++;D.bad=D.bad.filter(x=>x!=t);if(win){D.ok++;st.score++}else D.bad.push(t);save();
+document.getElementById('why').textContent=(win?'Correct. ':'Incorrect. ')+why;v.textContent='Continuer'}}
+function cards(i){stop();const Q=mix(typeof i=='number'?C[i][2]:all);let n=0,back=false;
+const show=()=>{const q=Q[n];h(`<p class="mute">Carte ${n+1} sur ${Q.length}. Touchez pour retourner.</p><button class="flash" id="f" aria-live="polite">${back?q[1].join('<br>')+'<br><small class="mute">'+q[3]+'</small>':q[0]}</button><div class="row"><button id="p">Précédente</button><button class="p" id="s">Suivante</button></div>`);
+on('#f',()=>{back=!back;show()});on('#p',()=>{n=(n+Q.length-1)%Q.length;back=false;show()});on('#s',()=>{n=(n+1)%Q.length;back=false;show()})};show()}
+function errors(){const Q=all.filter(q=>D.bad.includes(q[0]));
+h('<h2>Mes erreurs</h2>'+(Q.length?`<p>Une bonne réponse retire la question de cette liste.</p><ul>${Q.map(q=>'<li>'+q[0]+'</li>').join('')}</ul><button class="p" id="r">Refaire ces questions</button>`:'<p>Aucune erreur enregistrée. Lancez un quiz.</p><button class="p" id="r">Choisir un quiz</button>'));
+on('#r',()=>Q.length?quiz(mix(Q),null):tab('Quiz'))}
+const look=()=>{const r=document.documentElement;D.th?r.dataset.theme=D.th:delete r.dataset.theme;r.toggleAttribute('data-big',!!D.big)};
+function more(){h('<h2>Plus d’options</h2><div class="grid">'+[['day','📅 Question du jour'],['vf','✅ Vrai ou faux'],['gl','📚 Glossaire'],['er','🩺 Mes erreurs'],['st','⚙️ Réglages']].map(x=>`<button id="${x[0]}">${x[1]}</button>`).join('')+'</div>');
+on('#day',()=>quiz([all[Math.floor((Date.now()+36e5)/864e5)%all.length]],null));on('#vf',()=>vf(0,0));on('#gl',gloss);on('#er',errors);on('#st',settings)}
+function vf(n,sc){if(n==10)return h(`<h2>Vrai ou faux : ${sc} / 10</h2><p>Touchez Plus pour recommencer.</p>`);
+const q=mix(all)[0],yes=Math.random()<.5,a=mix(yes?q[1]:q[2])[0];
+h(`<p class="mute">${n+1} sur 10</p><h2>${q[0]}</h2><p class="flash">${a}</p><p id="why" aria-live="polite"></p><div class="row"><button id="V">Vrai</button><button id="F">Faux</button></div>`);
+let done=false;on('#V,#F',b=>{if(done)return;done=true;const w=(b.id=='V')==yes;document.getElementById('why').innerHTML=(w?'Correct. ':'Incorrect. ')+q[3]+' <button class="p" id="nx">Continuer</button>';on('#nx',()=>vf(n+1,sc+w))})}
+function gloss(){const G=[['ADN ligase','Relie les fragments d’ADN.'],['Cdk','Sérine-thréonine kinase activée par une cycline.'],['Centromère','Région qui unit les chromatides sœurs.'],['Codon','Trois nucléotides de l’ARNm.'],['Exon','Séquence conservée dans l’ARNm mature.'],['Intron','Séquence éliminée par épissage.'],['Kinétochore','Complexe où se fixent les microtubules.'],['Nucléosome','ADN enroulé autour d’un octamère d’histones.'],['Primase','Synthétise l’amorce d’ARN.'],['Télomérase','Transcriptase inverse qui allonge les télomères.']];
+h('<h2>Glossaire</h2><dl>'+G.map(g=>`<dt><strong>${g[0]}</strong></dt><dd>${g[1]}</dd>`).join('')+'</dl>')}
+function settings(){h(`<h2>Réglages</h2><div class="grid"><button id="t">Thème : ${D.th=='dark'?'sombre':D.th?'clair':'automatique'}</button><button id="g">Texte : ${D.big?'grand':'normal'}</button><button id="n">Examen : ${D.len||15} questions</button></div>`);
+const go=()=>{save();look();settings()};
+on('#t',()=>{D.th=!D.th?'light':D.th=='light'?'dark':'';go()});on('#g',()=>{D.big=!D.big;go()});on('#n',()=>{D.len={10:15,15:20,20:10}[D.len||15];go()})}
+const who=document.getElementById('who');
+const code=t=>[...t].reduce((a,c)=>(a*31+c.charCodeAt(0))>>>0,7);
+function auth(isNew){stop();nav.hidden=true;who.textContent='';
+if(isNew===undefined)isNew=!Object.keys(U).length;
+h(`<div class="hero"><div><b>Bienvenue</b><p>Biologie cellulaire, PCEM1</p></div>${CELL}</div><h2>${isNew?'Créer un compte':'Se connecter'}</h2><p><label for="nm">Prénom ou pseudo</label><input class="f" id="nm" maxlength="20" autocomplete="off"><label for="pin">Code à 4 chiffres (pas un vrai mot de passe)</label><input class="f" id="pin" type="password" inputmode="numeric" maxlength="4" autocomplete="off"></p><p id="msg" role="alert"></p><div class="row"><button class="p" id="go">${isNew?'Créer mon compte':'Se connecter'}</button><button id="sw">${isNew?'J’ai déjà un compte':'Créer un compte'}</button></div><p class="mute">Le compte et la progression restent sur cet appareil.</p>`);
+on('#sw',()=>auth(!isNew));
+on('#go',()=>{const n=document.getElementById('nm').value.trim(),p=document.getElementById('pin').value,k=n.toLowerCase(),m=t=>document.getElementById('msg').textContent=t;
+if(!n)return m('Écrivez un prénom ou un pseudo.');
+if(!/^\d{4}$/.test(p))return m('Le code doit contenir 4 chiffres.');
+const has=Object.hasOwn(U,k);
+if(isNew){if(has)return m('Ce nom existe déjà sur cet appareil. Choisissez-en un autre ou connectez-vous.');
+const first=!Object.keys(U).length;U[k]={n,p:code(p)};put('bc-users',U);if(first&&get('bc2'))put('bc:'+k,get('bc2'))}
+else if(!has||U[k].p!==code(p))return m('Nom ou code incorrect. Vérifiez et réessayez.');
+user=k;D=Object.assign({s:{},bad:[],n:0,ok:0},get('bc:'+k));
+who.textContent=U[k].n+' · Quitter';nav.hidden=false;look();tab('Accueil')})}
+who.onclick=()=>auth(false);
+auth();
+</script></body></html>
